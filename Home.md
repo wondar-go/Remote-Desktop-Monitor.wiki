@@ -2,12 +2,12 @@
 ## our software name : remote desktop monitor(远程桌面监控系统)
 <bold>Team Member
 * 余伟浩<br>
-    GithubID:<br>
-    Email:<br>
-    Role:
+    GithubID:<br>Mark225
+    Email:<br>809081457@qq.com
+    Role:Scrum Master
 * 潘皓彬<br>
-    GithubID:<br>
-    Email:<br>
+    GithubID:<br>Benson233
+    Email:<br>15011629337@163.com
     Role:
 * 陈运达<br>
     GithubID:wondar-go<br>
