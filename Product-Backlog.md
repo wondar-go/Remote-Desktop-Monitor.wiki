@@ -22,7 +22,27 @@
 ## 功能优先级分级
 &nbsp;&nbsp;**软件功能编号（Software Function）.功能名称**（描述）
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级最低，III最高）
+<br>
 <br>&nbsp;&nbsp;**sf1.管理员登录**（服务器端的用户输入登录名和密码，登陆后作为管理员，管理客户端）
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级）
+<br>
 <br>&nbsp;&nbsp;**sf2.向客户端发送消息和文件**（服务器端的管理员将需要发送的消息或文件发送给客户端，可以群发和指定用户发送）
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级）
+<br>
+<br>&nbsp;&nbsp;**sf3.视频直播与演示**（管理员限制客户端的功能，将当前服务端的内容通过网络在客户端播放）
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级）
+<br>
+<br>&nbsp;&nbsp;**sf4.帮助文档**（客户端的软件功能说明书）
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级）
+<br>
+<br>&nbsp;&nbsp;**sf5.个人信息**（客户端可以查看自己的个人信息，包括用户名和登录时间）
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级）
+<br>
+<br>&nbsp;&nbsp;**sf6.黑屏与解除黑屏**（管理员将客户端的操作功能全部限制，通过解除黑屏来撤销限制）
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（II级）
+<br>
+<br>&nbsp;&nbsp;**sf7.远程开机与关机**（管理员通过服务端设置客户端电脑开关机）
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（II级）
+<br>
+<br>&nbsp;&nbsp;**sf8.举手**（客户端通过这个功能向服务端发出提示）
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（II级）
