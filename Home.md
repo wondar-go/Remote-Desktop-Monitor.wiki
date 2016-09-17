@@ -20,7 +20,7 @@
 
 ***
 ## Idea Propolsal
-
+[Idea Propolsal](https://github.com/wondar-go/Remote-Desktop-Monitor/wiki/Idea-Proposal)
 ***
 ## Product Backlog
-[Product Propolsal](https://github.com/wondar-go/Remote-Desktop-Monitor/wiki/Product-Backlog)
+[Product Backlog](https://github.com/wondar-go/Remote-Desktop-Monitor/wiki/Product-Backlog)
