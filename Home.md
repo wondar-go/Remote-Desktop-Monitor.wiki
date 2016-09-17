@@ -24,3 +24,25 @@
 ***
 ## Product Backlog
 [Product Backlog](https://github.com/wondar-go/Remote-Desktop-Monitor/wiki/Product-Backlog)
+
+***
+# Requirement Validation
+
+***
+# Architecture and Design
+
+***
+# Content
+
+***
+# Sprint
+
+***
+# Scrums
+
+***
+#Communication
+
+***
+# Tools
+***
